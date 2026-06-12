@@ -1,0 +1,22 @@
+asset_type,display_value
+laptop,Laptop
+desktop,Desktop
+tablet,Tablet
+server,Server
+printer,Printer
+barcode_reader,Barcode Reader
+android_box,Android Box
+scanner,Scanner
+network_switch,Network Switch
+firewall,Firewall
+access_point,Access Point
+router,Router
+monitor,Monitor
+projector,Projector
+video_conference_device,Video Conference Device
+audio_conference_device,Audio Conference Device
+smart_board,Smart Board
+drawing_pad,Drawing Pad
+facial_recognition_device,Facial Recognition Device
+fingerprint_scanner,Fingerprint Scanner
+ip_desk_phone,IP Desk Phone
